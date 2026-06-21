@@ -181,6 +181,127 @@ The GitHub-ready repository must contain:
 
 The report body must include the GitHub repository URL. A QR code may be added, but it cannot replace the written URL.
 
+## GitHub Final Delivery and Clean-Clone Reproducibility
+
+Final delivery must publish all original code, helper functions, configuration files, data-acquisition instructions, experiment parameters, result-generation scripts, run instructions, Word/PDF report artifacts, figure manifests, logs, and tests to the user's GitHub account.
+
+GitHub account owner: `xueh0635-design`.
+
+Recommended repository name: `wavelet-biomedical-denoising`.
+
+Use the current project-bound GitHub remote if one is already configured. If no remote is configured:
+
+1. Check whether the repository can be created or connected under `xueh0635-design`.
+2. If the environment has no permission to create the repository, record this as a BLOCKER in `BLOCKERS.md` and ask the user for the repository URL.
+3. Do not upload to an unrelated old repository.
+4. Do not overwrite another project without explicit confirmation.
+5. The final repository should be public and directly accessible/downloadable by the teacher unless the user explicitly requests a private repository.
+
+The GitHub repository must at minimum contain these logical contents. File names may be adapted to the real project, but the core contents must not be omitted:
+
+```text
+wavelet-biomedical-denoising/
+├── README.md
+├── LICENSE
+├── AGENTS.md
+├── main.m
+├── matlab/
+│   ├── load_ecg_signal.m
+│   ├── generate_ecg_signal.m
+│   ├── add_ecg_noise.m
+│   ├── wavelet_denoise.m
+│   ├── compare_wavelets.m
+│   ├── compare_levels.m
+│   ├── evaluate_metrics.m
+│   ├── plot_results.m
+│   └── export_all_figures.m
+├── data/
+│   ├── README.md
+│   ├── sample/
+│   └── download_data.m
+├── results/
+│   ├── figures/
+│   ├── tables/
+│   └── logs/
+├── report/
+│   ├── 课程报告.docx
+│   ├── 课程报告.pdf
+│   ├── REFERENCE_ANALYSIS.md
+│   ├── FIGURE_MANIFEST.md
+│   └── QUALITY_GATE.md
+├── reference/
+│   └── README.md
+└── tests/
+    ├── test_main.m
+    ├── test_metrics.m
+    └── test_reproducibility.m
+```
+
+The repository must include complete original MATLAB source, `main.m`, every called helper function, data source/download method, experiment parameters, wavelet-basis and decomposition-level configuration, SNR/RMSE/PRD/correlation calculation code, result-figure generation code, README, Word report, PDF report, figure traceability manifest, run logs, and necessary tests.
+
+Do not upload only code screenshots. Do not upload only the report without source. Do not upload partial core code while omitting helpers. Do not depend on hidden files outside the cloned repository.
+
+Final runnability must be judged from a fresh clone from GitHub, not from the current development directory. Before final acceptance:
+
+1. Commit and push all changes to GitHub.
+2. Create a new temporary directory.
+3. Clone the repository from GitHub.
+4. Do not copy extra files from the development directory.
+5. Follow `README.md` to configure the environment.
+6. Run `main` in MATLAB or `matlab -batch "main"` in batch-capable environments.
+7. Verify automatic data reading/generation, noise construction, wavelet decomposition, wavelet-threshold denoising, signal reconstruction, metric calculation, result-figure generation, and result-table export.
+8. Check generated results against the main report results.
+9. Write the full process to `results/logs/clean_clone_test.md`.
+10. Record test date, operating system, MATLAB version, required toolboxes, Git commit, actual commands, run result, output files, and problems/fixes.
+
+Only a successful clean-clone test permits the claim: "GitHub code can run."
+
+All code must avoid local-only assumptions:
+
+- Use relative paths; do not hard-code paths like `/Users/<name>/Desktop/...`.
+- `main.m` must locate the project root automatically.
+- `main.m` should initialize paths, for example using `projectRoot = fileparts(mfilename('fullpath')); addpath(genpath(fullfile(projectRoot, 'matlab')));` adapted to the actual structure.
+- Create missing output folders automatically.
+- Keep filename case consistent.
+- Do not depend on MATLAB's current working directory being correct.
+- Do not depend on unuploaded temporary files.
+- Set random seeds for random-noise experiments.
+- Centralize key parameters or document them in README.
+- Do not commit account tokens, passwords, API keys, or other secrets.
+- If large datasets are not uploaded, provide download scripts and source/permission/citation notes.
+- If data download fails, provide clear errors.
+- If third-party datasets are used, document source, license, and citation.
+- If synthetic ECG is used, clearly state it in code and report; never present synthetic data as real clinical data.
+
+`README.md` must be teacher-reproducible and include: project name, course-report title, project summary, repository structure, MATLAB version, required toolboxes, data sources, data download/generation method, one-command run method, step-by-step run method, parameter modification method, output locations, figure/table generation method, common errors and fixes, Word/PDF report locations, author information, and last successful verified Git commit.
+
+Before final submission:
+
+- Commit all valid files.
+- Do not leave important untracked files.
+- Do not leave uncommitted modifications.
+- Remove temporary caches, unrelated logs, and duplicate files.
+- Keep `.gitignore` reasonable.
+- Do not commit secrets.
+- Create a clear final commit, recommended message: `release: publish reproducible wavelet denoising course project`.
+- Prefer creating final tag `v1.0-course-report`.
+- The final report must cite the verified commit or final tag.
+- After pushing, confirm the GitHub web page shows every core file.
+
+The final Word/PDF report must add a final independent section: `附录：项目代码与复现说明`. It must include the project name, complete GitHub repository link, clickable hyperlink, plain-text URL, project contents, MATLAB environment requirements, one-command run method, data acquisition method, final tag or Git commit, and code usage notes.
+
+Suggested final URL format, only after the real repository exists:
+
+```text
+https://github.com/xueh0635-design/wavelet-biomedical-denoising
+```
+
+Do not fill a fake GitHub URL, fake tag, or fake commit before they exist. A QR code may be included, but the full text URL must remain present and copyable. Word links must be clickable. PDF export must be checked so the link remains clickable or at least clearly copyable.
+
+Every code screenshot in the report must trace to GitHub source and commit. `report/FIGURE_MANIFEST.md` must include for each code screenshot: figure number, report page number, GitHub file path, function name, screenshot line-number range, Git commit, whether it matches the final repository, and whether it was run-verified. If GitHub source changes after screenshots are captured, re-check screenshots; if the changed code affects screenshot content, regenerate screenshots, update Word/PDF, and update `FIGURE_MANIFEST.md`. Do not show old code in the report while GitHub uploads newer code.
+
+The project is truly complete only when all are satisfied: Word report, PDF report, all MATLAB source on GitHub, complete data acquisition method, accessible GitHub repository, clean-clone run success, `main.m` one-command generation of main results, report code screenshots matching GitHub source, final Word/PDF page with real GitHub link, supervisor PASS, fully checked `QUALITY_GATE.md`, and all final files pushed to GitHub.
+
 ## Quality Gate
 
 `report/QUALITY_GATE.md` is binding. Any unchecked item blocks `PROGRESS.md` from being set to `STATUS: DONE`.

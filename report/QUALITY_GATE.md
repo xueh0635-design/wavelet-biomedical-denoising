@@ -19,3 +19,23 @@ Any unchecked item blocks `PROGRESS.md` from being set to `STATUS: DONE`.
 - [ ] PDF逐页检查完成；
 - [ ] 监督Agent结论为PASS；
 - [ ] Git仓库无未提交修改。
+- [ ] GitHub仓库属于正确账号 `xueh0635-design`；
+- [ ] GitHub仓库链接真实可访问；
+- [ ] 完整原始代码已上传；
+- [ ] 所有辅助函数已上传；
+- [ ] `main.m`已上传；
+- [ ] `README.md`包含完整运行步骤；
+- [ ] 数据来源和获取方法完整；
+- [ ] 代码不包含本机绝对路径；
+- [ ] 代码不包含敏感信息；
+- [ ] 已完成GitHub干净克隆测试；
+- [ ] 从GitHub下载的代码可以独立运行；
+- [ ] `results/logs/clean_clone_test.md`已生成；
+- [ ] 测试基于最终Git commit；
+- [ ] 报告截图与GitHub源码一致；
+- [ ] Word最后一页已附GitHub链接；
+- [ ] PDF最后一页已附GitHub链接；
+- [ ] GitHub链接正确且清晰；
+- [ ] 最终标签或commit已记录；
+- [ ] Git仓库无未提交的重要修改；
+- [ ] 监督Agent已确认GitHub交付为PASS。

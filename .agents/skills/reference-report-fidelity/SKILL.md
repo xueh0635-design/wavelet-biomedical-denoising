@@ -39,3 +39,18 @@ This skill is mandatory for all work on the course report project: 《小波变�
 - Check that formulas are Word-recognizable equations, not raw LaTeX source or garbled text.
 - Check for image stretching, text overflow, pagination errors, separated figures/captions, blank pages, title-at-page-end problems, and broken numbering.
 - Never mark `PROGRESS.md` as `STATUS: DONE` unless `report/QUALITY_GATE.md` is fully checked and `report_supervisor` returns `PASS`.
+
+## GitHub Delivery Gate
+
+Before this skill may mark a report task complete, it must also verify GitHub final delivery and clean-clone reproducibility:
+
+- Confirm the target repository owner is `xueh0635-design` and the intended repository name is `wavelet-biomedical-denoising`, unless the user provides a different explicit URL.
+- If no GitHub remote is configured and the environment cannot create/connect the repository, record a BLOCKER and ask the user for the repository URL.
+- Verify the repository contains complete MATLAB source, `main.m`, helper functions, data download/generation scripts, results scripts, tests, README, Word report, PDF report, manifests, and logs.
+- Verify no code relies on local absolute paths, untracked hidden files, current working directory assumptions, or secrets.
+- Verify `README.md` is sufficient for a teacher to reproduce the project from a fresh clone.
+- Require a successful clean-clone test from GitHub, with results written to `results/logs/clean_clone_test.md`, before claiming the GitHub project runs.
+- Verify `main.m` can regenerate the main figures and tables from the cloned repository.
+- Verify the final Word and PDF report include `附录：项目代码与复现说明` with the real GitHub URL, final commit/tag, MATLAB requirements, run command, data-acquisition method, and project contents.
+- Verify every code screenshot in the report matches the GitHub source at the recorded commit and line range in `report/FIGURE_MANIFEST.md`.
+- Do not set `PROGRESS.md` to `STATUS: DONE` until GitHub delivery, clean-clone reproducibility, supervisor PASS, and every `report/QUALITY_GATE.md` item are complete.

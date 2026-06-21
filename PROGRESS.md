@@ -16,6 +16,7 @@ STATUS: IN_PROGRESS
   - `report/QUALITY_GATE.md`
   - `.agents/skills/reference-report-fidelity/SKILL.md`
   - `.codex/agents/report-supervisor.toml`
+- GitHub final-delivery and clean-clone reproducibility requirements have been added to project gates.
 
 ## Verified
 
@@ -28,7 +29,7 @@ STATUS: IN_PROGRESS
 
 ## Next Step
 
-Stage 2: explicitly run `$reference-report-fidelity`, then add or verify a root-level `main.m` that runs the MATLAB reproduction path. Update README, RUN_LOG.md, FIGURE_MANIFEST.md if outputs change, and create a Git commit.
+Stage 2: explicitly run `$reference-report-fidelity`, then add or verify a root-level `main.m` that runs the MATLAB reproduction path. Begin aligning the repository layout with the GitHub delivery target (`xueh0635-design/wavelet-biomedical-denoising`). Update README, RUN_LOG.md, FIGURE_MANIFEST.md if outputs change, and create a Git commit.
 
 ## Notes
 
@@ -36,3 +37,4 @@ Stage 2: explicitly run `$reference-report-fidelity`, then add or verify a root-
 - Do not rerun already verified stages unless the files they depend on changed.
 - If MATLAB is unavailable, record the limitation in `BLOCKERS.md` and continue with static validation only.
 - Do not set `STATUS: DONE` until `report/QUALITY_GATE.md` is fully checked and `report_supervisor` returns PASS.
+- Do not set `STATUS: DONE` until GitHub push, clean-clone test, final Word/PDF GitHub appendix, and GitHub delivery supervisor checks are complete.
