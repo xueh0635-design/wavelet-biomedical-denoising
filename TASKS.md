@@ -14,6 +14,13 @@ Project goal: finish the complete course report project titled "小波变换在�
 
 ## Stages
 
+0. Reference fidelity gate setup
+   - Locate `reference/严双淇.docx`.
+   - Complete `report/REFERENCE_ANALYSIS.md`.
+   - Maintain `report/QUALITY_GATE.md`.
+   - Use `$reference-report-fidelity` for all report/code/figure work.
+   - Invoke `report_supervisor` before declaring completion.
+
 1. Baseline audit
    - Verify current Python pipeline, generated data, figures, and DOCX report.
    - Confirm all ECG and noise data are real public PhysioNet data.

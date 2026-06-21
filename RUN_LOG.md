@@ -5,3 +5,12 @@
 - Prepared automation control files: `TASKS.md`, `PROGRESS.md`, `BLOCKERS.md`, and `RUN_LOG.md`.
 - Current project already contains Python pipeline, MATLAB reproduction script, figures, rendered report artifacts, and README.
 - Next automation stage should add or verify root-level `main.m`.
+
+## 2026-06-21 Reference Fidelity Gate Setup
+
+- Located the original reference report and copied it to `reference/严双淇.docx`.
+- Rendered the reference report successfully and confirmed it has 39 pages.
+- Created `report/REFERENCE_ANALYSIS.md` with page, chapter, formula, figure, code-screenshot, and result-figure density analysis.
+- Created `report/FIGURE_MANIFEST.md`, `report/QUALITY_GATE.md`, `.agents/skills/reference-report-fidelity/SKILL.md`, and `.codex/agents/report-supervisor.toml`.
+- Updated `AGENTS.md` with mandatory report-fidelity, screenshot, result-figure, GitHub reproducibility, and supervisor-gate requirements.
+- Next stage remains root-level `main.m`, now under the `$reference-report-fidelity` workflow.

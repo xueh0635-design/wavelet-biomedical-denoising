@@ -2,5 +2,7 @@
 __pycache__/
 *.pyc
 .DS_Store
+/严双淇.docx
 data/processed/
 report/rendered/
+report/reference_rendered/

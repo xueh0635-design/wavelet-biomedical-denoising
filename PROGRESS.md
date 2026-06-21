@@ -9,6 +9,13 @@ STATUS: IN_PROGRESS
 - Python denoising, plotting, status, and report generation scripts exist.
 - MATLAB reproduction script exists at `matlab/ecg_wavelet_denoise.m`.
 - DOCX report exists in `report/`.
+- Reference-report fidelity mechanism exists:
+  - `reference/严双淇.docx`
+  - `report/REFERENCE_ANALYSIS.md`
+  - `report/FIGURE_MANIFEST.md`
+  - `report/QUALITY_GATE.md`
+  - `.agents/skills/reference-report-fidelity/SKILL.md`
+  - `.codex/agents/report-supervisor.toml`
 
 ## Verified
 
@@ -16,13 +23,16 @@ STATUS: IN_PROGRESS
 - Metrics had 120 rows: 10 records x 12 leads.
 - SNR and RMSE were calculated in the Python pipeline.
 - Report rendered successfully to 11 pages in the current local workspace.
+- Original reference report rendered successfully to 39 pages.
+- Reference analysis was completed without copying original report wording, code, or conclusions.
 
 ## Next Step
 
-Stage 2: add or verify a root-level `main.m` that runs the MATLAB reproduction path, then update `README.md`, `RUN_LOG.md`, and create a Git commit.
+Stage 2: explicitly run `$reference-report-fidelity`, then add or verify a root-level `main.m` that runs the MATLAB reproduction path. Update README, RUN_LOG.md, FIGURE_MANIFEST.md if outputs change, and create a Git commit.
 
 ## Notes
 
 - Do not replace real PTB-XL or NSTDB data with synthetic Gaussian or sinusoidal noise.
 - Do not rerun already verified stages unless the files they depend on changed.
 - If MATLAB is unavailable, record the limitation in `BLOCKERS.md` and continue with static validation only.
+- Do not set `STATUS: DONE` until `report/QUALITY_GATE.md` is fully checked and `report_supervisor` returns PASS.
