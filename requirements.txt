@@ -1,0 +1,7 @@
+wfdb>=4.1.2
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+PyWavelets>=1.5
+matplotlib>=3.8
+python-docx>=1.1
