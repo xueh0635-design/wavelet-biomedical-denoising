@@ -17,6 +17,7 @@ STATUS: IN_PROGRESS
   - `.agents/skills/reference-report-fidelity/SKILL.md`
   - `.codex/agents/report-supervisor.toml`
 - GitHub final-delivery and clean-clone reproducibility requirements have been added to project gates.
+- GitHub repository creation is currently blocked because the browser is logged into an account whose available owner is `bbbb440`, not the required `xueh0635-design`.
 
 ## Verified
 
@@ -29,7 +30,7 @@ STATUS: IN_PROGRESS
 
 ## Next Step
 
-Stage 2: explicitly run `$reference-report-fidelity`, then add or verify a root-level `main.m` that runs the MATLAB reproduction path. Begin aligning the repository layout with the GitHub delivery target (`xueh0635-design/wavelet-biomedical-denoising`). Update README, RUN_LOG.md, FIGURE_MANIFEST.md if outputs change, and create a Git commit.
+Resolve GitHub owner mismatch first: log into `xueh0635-design`, grant repository creation permission, or provide a manually created public repository URL. After that, create/push `xueh0635-design/wavelet-biomedical-denoising`, then resume Stage 2 under `$reference-report-fidelity`.
 
 ## Notes
 

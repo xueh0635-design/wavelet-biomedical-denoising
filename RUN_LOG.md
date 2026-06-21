@@ -22,3 +22,11 @@
 - Expanded `AGENTS.md`, `$reference-report-fidelity`, `report_supervisor`, `report/QUALITY_GATE.md`, and `report/FIGURE_MANIFEST.md`.
 - Added final report appendix requirements for real GitHub URL, commit/tag, run method, data method, and project contents.
 - Next stage remains `main.m` and repository-layout alignment; no GitHub URL should be filled into the report until a real repository exists.
+
+## 2026-06-21 GitHub Creation Attempt
+
+- Opened GitHub new repository page using the current Chrome login state.
+- The only available owner in the repository owner selector was `bbbb440`.
+- Searching for `xueh0635-design` in the owner selector returned no owner.
+- Did not create the repository because project rules require owner `xueh0635-design`.
+- Recorded blocker in `BLOCKERS.md`.
