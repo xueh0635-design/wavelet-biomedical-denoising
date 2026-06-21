@@ -36,3 +36,12 @@
 - Browser account was switched to `xueh0635-design`.
 - Created public repository: `https://github.com/xueh0635-design/wavelet-biomedical-denoising`.
 - Repository was created empty, without README, `.gitignore`, or license initialization, so the local repository can be pushed without conflict.
+
+## 2026-06-21 GitHub Push Completed
+
+- Configured remote: `https://github.com/xueh0635-design/wavelet-biomedical-denoising.git`.
+- Authorized GitHub CLI as `xueh0635-design`.
+- Pushed local `main` branch to GitHub.
+- Verified remote default branch is `main`.
+- Verified GitHub repository is public and shows core files/directories including `README.md`, `AGENTS.md`, `matlab/`, `python/`, `report/`, and `reference/`.
+- Pushed commit: `94360cbcb451c7797ecf958fd0e264d1b87ea64c`.
