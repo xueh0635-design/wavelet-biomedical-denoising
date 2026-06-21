@@ -1,6 +1,6 @@
 # BLOCKERS
 
-## Active Blocker: GitHub owner mismatch
+## Resolved Blocker: GitHub owner mismatch
 
 Date: 2026-06-21
 
@@ -17,6 +17,11 @@ Required user action:
 - Manually create the public repository and provide the URL.
 
 Do not create or push the project to `bbbb440` unless the user explicitly changes the required GitHub owner.
+
+Resolution:
+
+- The browser account was switched to `xueh0635-design`.
+- The public repository `https://github.com/xueh0635-design/wavelet-biomedical-denoising` was created on 2026-06-21.
 
 Potential blockers that require user input:
 

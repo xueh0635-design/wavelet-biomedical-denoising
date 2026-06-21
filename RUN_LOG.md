@@ -30,3 +30,9 @@
 - Searching for `xueh0635-design` in the owner selector returned no owner.
 - Did not create the repository because project rules require owner `xueh0635-design`.
 - Recorded blocker in `BLOCKERS.md`.
+
+## 2026-06-21 GitHub Repository Created
+
+- Browser account was switched to `xueh0635-design`.
+- Created public repository: `https://github.com/xueh0635-design/wavelet-biomedical-denoising`.
+- Repository was created empty, without README, `.gitignore`, or license initialization, so the local repository can be pushed without conflict.

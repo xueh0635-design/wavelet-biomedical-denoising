@@ -17,7 +17,7 @@ STATUS: IN_PROGRESS
   - `.agents/skills/reference-report-fidelity/SKILL.md`
   - `.codex/agents/report-supervisor.toml`
 - GitHub final-delivery and clean-clone reproducibility requirements have been added to project gates.
-- GitHub repository creation is currently blocked because the browser is logged into an account whose available owner is `bbbb440`, not the required `xueh0635-design`.
+- GitHub repository was created under the required owner: `https://github.com/xueh0635-design/wavelet-biomedical-denoising`.
 
 ## Verified
 
@@ -30,7 +30,7 @@ STATUS: IN_PROGRESS
 
 ## Next Step
 
-Resolve GitHub owner mismatch first: log into `xueh0635-design`, grant repository creation permission, or provide a manually created public repository URL. After that, create/push `xueh0635-design/wavelet-biomedical-denoising`, then resume Stage 2 under `$reference-report-fidelity`.
+Push the current local repository to `https://github.com/xueh0635-design/wavelet-biomedical-denoising`, then resume Stage 2 under `$reference-report-fidelity`: add or verify root-level `main.m` and align the repository layout with the GitHub delivery target.
 
 ## Notes
 
